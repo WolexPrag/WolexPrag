@@ -1,16 +1,17 @@
-## Hi there 👋
+### Skills
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-7F00FF?style=for-the-badge&logo=csharp&logoColor=white)
 
-<!--
-**WolexPrag/WolexPrag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Libraries
+![Mirror](https://img.shields.io/badge/Mirror-006400?style=for-the-badge)
+![VContainer](https://img.shields.io/badge/VContainer-1E90FF?style=for-the-badge)
+![UniTask](https://img.shields.io/badge/UniTask-C76A00?style=for-the-badge)
+![R3](https://img.shields.io/badge/R3-8B0000?style=for-the-badge)
 
-Here are some ideas to get you started:
+----
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects 
+#### Kiduw (with Multiplayer)
+- Ganre: Extraction Shooter 2d
+- Stack: Unity,C#, Mirror,UniTask,R3,VContainer
+- The Purposes: Online extraction shooter 2d for low-end devices and cross-platform
